@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Saya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+
+
+  </head>
+  <body class="bg-gradient-to-br from-gray-900 to-gray-800 text-white flex items-center justify-center min-h-screen">
+    <div class="cv-container grid md:grid-cols-3 bg-gray-800 rounded-2xl shadow-2xl overflow-hidden w-11/12 max-w-5xl">
+      <aside class="bg-gray-900 p-8 md:col-span-1 flex flex-col items-center">
+        <img
+          src="assets/profile.jpg"
+          alt="Foto Profil"
+          class="rounded-full w-32 h-32 border-4 border-indigo-500 object-cover mb-4 transition-transform duration-300 hover:scale-110"
+        />
+        <h2 class="text-2xl font-semibold mb-1">Agung Fitra Ari</h2>
+        <p class="text-gray-400 text-sm mb-6">[Mahasiswa]</p>
+
+        <!-- Kontak -->
+        <div class="w-full mb-6">
+          <h3 class="section-title">Kontak</h3>
+          <ul class="text-sm space-y-1 text-gray-300">
+            <li>📞 081222996593</li>
+            <li>✉️ agungfitra0912@gmail.com</li>
+            <li>📍 [JL.Ikan Kakap GG.1A NO.1]</li>
+            <li>
+              🔗
+              <a href="#" class="text-indigo-400 hover:underline">LinkedIn</a> |
+              <a href="#" class="text-indigo-400 hover:underline">GitHub</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Skill -->
+        <div class="w-full mb-6">
+          <h3 class="section-title">Keahlian</h3>
+          <ul class="text-sm space-y-1 text-gray-300 list-disc list-inside">
+            <li>HTML, CSS, JavaScript</li>
+            <li>Tailwind & React</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </div>
+
+        <!-- Pendidikan -->
+        <div class="w-full">
+          <h3 class="section-title">Pendidikan</h3>
+          <p class="text-sm text-gray-300">
+            <strong>[Universitas Muhammadiyah Malang]</strong><br />
+            S1 - [informatika] (2021 - Sekarang)
+          </p>
+        </div>
+      </aside>
+
+      <!-- RIGHT -->
+      <main class="p-8 md:col-span-2">
+        <section class="mb-6">
+          <h2 class="text-indigo-400 text-xl font-semibold mb-2">Tentang Saya</h2>
+          <p class="text-gray-300 leading-relaxed">
+            [Saya adalah mahasiswa informatika di universitas muhammadiyah malang, bidang minat saya adalah di pemrograman web]
+          </p>
+        </section>
+
+        <section class="mb-6">
+          <h2 class="text-indigo-400 text-xl font-semibold mb-2">Pengalaman</h2>
+          <div class="space-y-4">
+            <div>
+              <h3 class="font-semibold text-white">[House Of Zama / UI ]</h3>
+              <span class="text-sm text-gray-400">2025 - 2025</span>
+              <p class="text-gray-300 text-sm mt-1">
+                [Saya membuat sebuah desain interface untuk sebuah website katalog.]
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="mb-6">
+          <h2 class="text-indigo-400 text-xl font-semibold mb-2">Proyek</h2>
+          <div class="space-y-4">
+            <div>
+              <h3 class="font-semibold text-white">[Membuat CV Online]</h3>
+              <span class="text-sm text-gray-400">[Membuat CV dengan html, css, dan javascript]</span>
+              <p class="text-gray-300 text-sm mt-1">
+                [Saya membuat CV dengan menggunakan html dan css menggunakan tailwind agar mempermudah saya dalam merubah desain css.]
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="text-center text-gray-500 text-xs mt-10">
+          © 2025 [Agung FItra Ari] - CV Online
+        </footer>
+      </main>
+    </div>
+
+    <script>
+      // Animasi kecil pada foto profil
+      document.querySelector("img").addEventListener("click", () => {
+        alert("Halo! Ini CV milik saya 😎");
+      });
+    </script>
+  </body>
+</html>

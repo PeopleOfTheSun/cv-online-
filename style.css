@@ -1,0 +1,30 @@
+.section-title {
+  @apply text-indigo-400 font-semibold mb-2 border-b border-indigo-500 inline-block pb-1;
+}
+
+.cv-container {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar halus */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #6c63ff;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #1f1f2e;
+}
